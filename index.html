@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ratio Café & Té — Café y té de especialidad en Ecuador</title>
+<meta name="description" content="Proveeduría, equipo y capacitación de café y té de especialidad en Ecuador. Fundado por Fabricio Viteri en Ambato. La misma exigencia para café y té, un solo proveedor.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ratio Café & Té — Café y té de especialidad en Ecuador">
+<meta property="og:description" content="Proveeduría, equipo y capacitación para quienes no aceptan un café o un té promedio — desde el grano hasta la taza.">
+<meta property="og:locale" content="es_EC">
+<meta property="og:site_name" content="Ratio Café & Té">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Ratio Café & Té",
+  "founder": { "@type": "Person", "name": "Fabricio Viteri" },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ambato",
+    "addressRegion": "Tungurahua",
+    "addressCountry": "EC"
+  },
+  "telephone": "+593984231110",
+  "servesCuisine": "Café y té de especialidad",
+  "sameAs": ["https://instagram.com/ratio.coffe"],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "21:00"
+  }
+}
+</script>
+<style>
+  /* ======= Variables ======= */
+  :root {
+    --crema: #F7F1E8;
+    --crema-2: #EFE6D7;
+    --tinta: #2B2118;
+    --tinta-2: #6B5A4A;
+    --turquesa: #3FB6A6;
+    --magenta: #E5478A;
+    --acento-grad: linear-gradient(135deg, #3FB6A6 0%, #E5478A 100%);
+    --sombra: 0 8px 24px rgba(43, 33, 24, 0.08);
+    --radio-chip: 8px;
+    --radio-card: 16px;
+    --radio-cont: 24px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--tinta);
+    background: var(--crema);
+  }
+  h1, h2, h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+    color: var(--tinta);
+  }
+  h1 { font-size: clamp(2.25rem, 4vw + 1rem, 3.5rem); line-height: 1.1; }
+  h2 { font-size: clamp(1.6rem, 2.4vw + 1rem, 2.25rem); line-height: 1.2; }
+  h3 { font-size: clamp(1.2rem, 1.2vw + 1rem, 1.5rem); line-height: 1.3; }
+  p { font-size: 1.0625rem; color: var(--tinta-2); }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+  ul { padding-left: 0; list-style: none; margin: 0; }
+
+  .skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: var(--tinta);
+    color: var(--crema);
+    padding: 12px 20px;
+    border-radius: 0 0 8px 0;
+    z-index: 1000;
+  }
+  .skip-link:focus { left: 0; }
+
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section {
+    scroll-margin-top: 80px;
+    padding: 80px 0;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--turquesa);
+    margin-bottom: 12px;
+  }
+
+  /* ======= Header ======= */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background: var(--crema);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(43, 33, 24, 0.08);
+  }
+  .header-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 88px;
+  }
+  .logo-link { display: flex; align-items: center; opacity: 0.95; transition: opacity 0.3s ease; }
+  header.scrolled .logo-link { opacity: 1; }
+  .logo-link img {
+    max-height: 72px;
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+  }
+  @media (min-width: 640px) {
+    .header-inner { min-height: 100px; }
+    .logo-link img { max-height: 84px; }
+  }
+  nav.main-nav { display: none; }
+  nav.main-nav ul { display: flex; gap: 28px; }
+  nav.main-nav a {
+    text-decoration: none;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--tinta-2);
+    transition: color 0.2s ease;
+  }
+  nav.main-nav a:hover { color: var(--tinta); }
+  .nav-cta {
+    display: none;
+  }
+  .nav-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 8px;
+    color: var(--tinta);
+  }
+  @media (min-width: 1024px) {
+    nav.main-nav { display: block; }
+    .nav-toggle { display: none; }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 20px;
+      border-radius: var(--radio-chip);
+      background: var(--acento-grad);
+      color: #fff;
+      font-weight: 500;
+      font-size: 0.9375rem;
+      text-decoration: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+    .nav-cta:hover { transform: translateY(-2px); opacity: 0.92; }
+  }
+  #mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 24px 20px;
+    background: var(--crema);
+    border-bottom: 1px solid rgba(43, 33, 24, 0.08);
+  }
+  #mobile-menu.open { display: flex; }
+  #mobile-menu a {
+    padding: 10px 0;
+    text-decoration: none;
+    color: var(--tinta-2);
+    font-weight: 500;
+    border-bottom: 1px solid rgba(43,33,24,0.06);
+  }
+  @media (min-width: 1024px) { #mobile-menu { display: none !important; } }
+
+  /* ======= Buttons ======= */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border-radius: var(--radio-chip);
+    font-weight: 500;
+    font-size: 1rem;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  }
+  .btn-primary {
+    background: var(--acento-grad);
+    color: #fff;
+    box-shadow: var(--sombra);
+  }
+  .btn-primary:hover { transform: translateY(-2px); opacity: 0.94; }
+  .btn-secondary {
+    background: transparent;
+    color: var(--tinta);
+    border: 1.5px solid var(--tinta);
+  }
+  .btn-secondary:hover { background: var(--tinta); color: var(--crema); }
+
+  .chip {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: var(--radio-chip);
+    background: var(--crema-2);
+    color: var(--tinta-2);
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+  .chip-magenta { background: var(--magenta); color: #fff; }
+
+  /* ======= Hero ======= */
+  .hero .container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+    padding-top: 40px;
+  }
+  .hero-text p.lead { font-size: 1.125rem; margin-bottom: 32px; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 16px; }
+  .hero-media picture {
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    padding-top: 125%;
+  }
+  .hero-media img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    border-radius: var(--radio-cont);
+    box-shadow: var(--sombra), inset 0 0 0 1px rgba(43, 33, 24, 0.08);
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: var(--crema-2);
+    border: 10px solid var(--crema);
+  }
+  @media (min-width: 1024px) {
+    .hero .container { grid-template-columns: 1.1fr 1fr; gap: 56px; padding-top: 60px; }
+  }
+
+  /* ======= Sobre Ratio ======= */
+  .sobre-grid { display: flex; flex-direction: column; gap: 32px; max-width: 820px; }
+  blockquote.destacada {
+    border-left: 4px solid transparent;
+    border-image: var(--acento-grad) 1;
+    padding: 8px 0 8px 24px;
+    margin: 8px 0;
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.1rem, 1.2vw + 1rem, 1.4rem);
+    font-weight: 600;
+    color: var(--tinta);
+    font-style: normal;
+  }
+  .firma { color: var(--tinta-2); font-size: 0.9375rem; margin-top: 8px; }
+
+  /* ======= Café y Té ======= */
+  .bg-crema2 { background: var(--crema-2); }
+  .cafe-te-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-top: 40px;
+  }
+  @media (min-width: 640px) {
+    .cafe-te-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .card {
+    background: #fff;
+    border-radius: var(--radio-card);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+  }
+  .card-media {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    overflow: hidden;
+  }
+  .card-media img {
+    position: absolute;
+    inset: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radio-card);
+    border: 8px solid var(--crema);
+    box-shadow: inset 0 0 0 1px rgba(43, 33, 24, 0.08);
+  }
+  .card-body { padding: 24px; }
+  .card-body ul li {
+    padding: 6px 0 6px 24px;
+    position: relative;
+    color: var(--tinta-2);
+    font-size: 0.9375rem;
+  }
+  .card-body ul li::before {
+    content: "•";
+    position: absolute;
+    left: 4px;
+    color: var(--turquesa);
+    font-weight: 700;
+  }
+  .negocios-block {
+    margin-top: 64px;
+    padding: 48px;
+    border-radius: var(--radio-cont);
+  }
+  .productos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 40px;
+  }
+  @media (min-width: 640px) { .productos-grid { grid-template-columns: repeat(3, 1fr); } }
+  .producto-card {
+    background: #fff;
+    border-radius: var(--radio-card);
+    padding: 28px;
+    text-align: center;
+    box-shadow: var(--sombra);
+  }
+  .producto-card .placeholder-box {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: var(--crema-2);
+    border-radius: var(--radio-chip);
+    margin-bottom: 16px;
+  }
+
+  /* ======= Herramientas ======= */
+  .herramientas-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 40px;
+  }
+  @media (min-width: 640px) { .herramientas-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .herramientas-grid { grid-template-columns: repeat(4, 1fr); } }
+  .herr-card {
+    background: #fff;
+    border-radius: var(--radio-card);
+    padding: 28px 24px;
+    box-shadow: var(--sombra);
+  }
+  .herr-card .icon { font-size: 2rem; margin-bottom: 12px; }
+  .callout {
+    margin-top: 48px;
+    padding: 28px 32px;
+    background: var(--crema-2);
+    border-left: 4px solid transparent;
+    border-image: var(--acento-grad) 1;
+    border-radius: var(--radio-card);
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  .aliado-block { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 32px; }
+  .aliado-block > div { flex: 1; min-width: 240px; }
+
+  /* ======= Capacitaciones ======= */
+  .capacita-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 40px;
+  }
+  @media (min-width: 640px) { .capacita-grid { grid-template-columns: repeat(2, 1fr); } }
+  .precio-card {
+    background: #fff;
+    border-radius: var(--radio-card);
+    padding: 32px;
+    box-shadow: var(--sombra);
+  }
+  .precio-card .precio { font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 600; margin-bottom: 4px; }
+  .precio-card .sub { color: var(--tinta-2); font-size: 0.9375rem; margin-bottom: 20px; }
+  .precio-card ul li { padding: 4px 0; font-size: 0.9375rem; color: var(--tinta-2); }
+  .badge-card {
+    background: var(--crema-2);
+    border-radius: var(--radio-card);
+    padding: 32px;
+    position: relative;
+  }
+
+  /* ======= Testimonios ======= */
+  .testi-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 40px;
+  }
+  @media (min-width: 640px) { .testi-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .testi-grid { grid-template-columns: repeat(4, 1fr); } }
+  .testi-card {
+    background: #fff;
+    border-radius: var(--radio-card);
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: var(--sombra);
+  }
+  .avatar-placeholder {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--crema-2);
+    margin: 0 auto 16px;
+    flex-shrink: 0;
+  }
+  .testi-reservado {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border-radius: var(--radio-card);
+    padding: 28px 32px;
+    box-shadow: var(--sombra);
+    max-width: 560px;
+  }
+
+  /* ======= Galería — carrusel ======= */
+  .galeria-carousel {
+    position: relative;
+    margin-top: 40px;
+    padding: 0 8px;
+  }
+  @media (min-width: 1024px) { .galeria-carousel { padding: 0 56px; } }
+  .galeria-track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 4px 4px 16px;
+    margin: 0 -4px;
+  }
+  .galeria-track::-webkit-scrollbar { display: none; }
+  .galeria-slide {
+    flex: 0 0 auto;
+    width: 74%;
+    scroll-snap-align: center;
+  }
+  @media (min-width: 640px) { .galeria-slide { width: 42%; } }
+  @media (min-width: 1024px) { .galeria-slide { width: 27%; } }
+  .galeria-item {
+    display: block;
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    border: none;
+    background: var(--crema-2);
+    margin: 0;
+    cursor: zoom-in;
+    font: inherit;
+    border-radius: var(--radio-card);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+  }
+  .galeria-item:focus-visible { outline: 2px solid var(--turquesa); outline-offset: 3px; }
+  .galeria-item img {
+    position: absolute;
+    inset: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radio-card);
+    border: 8px solid var(--crema);
+    box-shadow: inset 0 0 0 1px rgba(43, 33, 24, 0.08);
+    transition: transform 0.3s ease;
+  }
+  .galeria-item:hover img { transform: scale(1.05); }
+  .carousel-arrow {
+    position: absolute;
+    top: 42%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(43, 33, 24, 0.1);
+    background: var(--crema);
+    box-shadow: var(--sombra);
+    color: var(--tinta);
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+  @media (min-width: 1024px) { .carousel-arrow { display: flex; } }
+  .carousel-arrow:hover { transform: translateY(-50%) scale(1.06); }
+  .carousel-arrow.prev { left: 0; }
+  .carousel-arrow.next { right: 0; }
+  .carousel-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+  }
+  .carousel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    background: var(--crema-2);
+    cursor: pointer;
+    transition: background 0.25s ease, width 0.25s ease;
+  }
+  .carousel-dot.active { background: var(--turquesa); width: 22px; border-radius: 4px; }
+
+  /* ======= Lightbox ======= */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(43, 33, 24, 0.92);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+  .lightbox.open { opacity: 1; pointer-events: auto; }
+  .lightbox img {
+    max-width: 100%;
+    max-height: 85vh;
+    border-radius: var(--radio-card);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+  .lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background: var(--crema);
+    color: var(--tinta);
+    font-size: 1.25rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ======= FAQ ======= */
+  .faq-list { margin-top: 40px; max-width: 760px; }
+  details {
+    background: #fff;
+    border-radius: var(--radio-card);
+    margin-bottom: 16px;
+    padding: 8px 24px;
+    box-shadow: var(--sombra);
+  }
+  summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    font-weight: 500;
+    font-size: 1.0625rem;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "▸";
+    color: var(--turquesa);
+    font-size: 1rem;
+    transition: transform 0.25s ease;
+    margin-left: 16px;
+    flex-shrink: 0;
+  }
+  details[open] summary::after { transform: rotate(90deg); }
+  details p { padding-bottom: 20px; margin: 0; }
+
+  /* ======= Contacto + Footer (unificados, versión compacta) ======= */
+  .site-footer {
+    scroll-margin-top: 80px;
+    background: var(--tinta);
+    color: var(--crema);
+    padding: 48px 0 28px;
+    text-align: center;
+  }
+  .footer-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 14px;
+    font-size: 0.875rem;
+    color: rgba(247, 241, 232, 0.85);
+  }
+  .footer-info-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(247, 241, 232, 0.85);
+    text-decoration: none;
+  }
+  a.footer-info-item:hover { color: var(--crema); }
+  .footer-info-item svg { width: 15px; height: 15px; color: var(--turquesa); flex-shrink: 0; }
+  .footer-dot { color: rgba(247, 241, 232, 0.3); }
+  .contacto-final { margin-top: 24px; }
+
+  .footer-brand {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(247, 241, 232, 0.12);
+  }
+  .footer-brand img {
+    height: 96px;
+    width: auto;
+    object-fit: contain;
+    margin: 0 auto 18px;
+    filter: brightness(0) invert(1);
+  }
+  .footer-brand p { color: rgba(247, 241, 232, 0.55); font-size: 0.8125rem; margin: 0; }
+
+  /* ======= WhatsApp Floating ======= */
+  .wa-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 56px;
+    padding: 0 16px 0 0;
+    border-radius: 28px;
+    background: #25D366;
+    color: #fff;
+    text-decoration: none;
+    overflow: hidden;
+    width: 56px;
+    box-shadow: var(--sombra);
+    opacity: 0;
+    transition: opacity 0.5s ease, width 0.25s ease, padding 0.25s ease;
+  }
+  .wa-float.visible { opacity: 1; }
+  .wa-float .wa-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .wa-float .wa-label {
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: max-width 0.25s ease;
+  }
+  .wa-float:hover { width: auto; padding-right: 20px; }
+  .wa-float:hover .wa-label { max-width: 220px; }
+
+  /* ======= Reduced motion ======= */
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header id="site-header">
+  <div class="header-inner">
+    <a href="#inicio" class="logo-link" aria-label="Ratio Café & Té — inicio">
+      <img src="./Recursos/Captura de pantalla 2026-08-17 092917.png" alt="Logo de Ratio Café & Té">
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#sobre-ratio">Sobre Ratio</a></li>
+        <li><a href="#cafe-te">Café y té</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#capacitaciones">Capacitaciones</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/593984231110" target="_blank" rel="noopener">Escríbenos</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+  </div>
+  <div id="mobile-menu">
+    <a href="#sobre-ratio">Sobre Ratio</a>
+    <a href="#cafe-te">Café y té</a>
+    <a href="#herramientas">Herramientas</a>
+    <a href="#capacitaciones">Capacitaciones</a>
+    <a href="#galeria">Galería</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contacto">Contacto</a>
+    <a href="https://wa.me/593984231110" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== 1. HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h1>Café y té de especialidad. La misma exigencia, un solo proveedor.</h1>
+        <p class="lead">Proveeduría, equipo y capacitación para quienes no aceptan un café o un té promedio — desde el grano hasta la taza que sirve tu barista.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://wa.me/593984231110" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+          <a class="btn btn-secondary" href="#cafe-te">Ver catálogo</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <!-- TODO: reemplazar por video de Fabricio -->
+        <picture>
+          <img src="./Cafe/Captura de pantalla 2026-08-17 095011.png" alt="Preparación de café de especialidad en Ratio" width="428" height="540" loading="lazy">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2. SOBRE RATIO ===== -->
+  <section id="sobre-ratio">
+    <div class="container">
+      <span class="eyebrow">Sobre Ratio</span>
+      <div class="sobre-grid">
+        <h2>La historia detrás de Ratio</h2>
+        <p>Antes de Ratio tuve Contraste, una cafetería de especialidad en Ambato. La pandemia nos obligó a cerrar, pero el café nunca dejó de ser mi obsesión. Viajé a Colombia a certificarme en café de especialidad y entendí algo: no bastaba con vender buen café — había que enseñar lo que realmente significa un café bien hecho. Después descubrí que el té merecía la misma exigencia. Así nació Ratio: el único lugar en Ecuador que trata al café y al té de especialidad con el mismo nivel de rigor técnico — y que le enseña a sus clientes por qué eso importa.</p>
+        <blockquote class="destacada">
+          "Defendemos el factor humano de cada bebida, no el factor comercial. Un buen barista no repite una receta: entiende a quién le está sirviendo."
+        </blockquote>
+        <p class="firma">— Fabricio Viteri, fundador de Ratio</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. CAFÉ Y TÉ DE ESPECIALIDAD ===== -->
+  <section id="cafe-te">
+    <div class="container">
+      <span class="eyebrow">Nuestro producto</span>
+      <h2>Café y té de especialidad</h2>
+      <p>Café 100% ecuatoriano, en grano y molido, con perfiles de 80 a 89 puntos y tueste personalizado según lo que prepares: espresso o brew. Línea completa de té, infusiones y tisanas importadas, seleccionadas con el mismo criterio de especialidad que aplicamos al café.</p>
+
+      <div class="cafe-te-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="./Cafe/Captura de pantalla 2026-08-17 095752.png" alt="Granos de café de especialidad ecuatoriano" width="578" height="385" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Café</h3>
+            <ul>
+              <li>Disponible en grano o molido, según tu método</li>
+              <li>Perfiles de 80 a 89 puntos, 100% ecuatoriano</li>
+              <li>Tueste personalizado para espresso o brew</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="./Té/Captura de pantalla 2026-08-17 101836.png" alt="Lata de té de especialidad Ratio" width="403" height="538" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Té</h3>
+            <ul>
+              <li>Infusiones y tisanas importadas</li>
+              <li>Seleccionado con el mismo criterio de especialidad que el café</li>
+              <li>Línea completa: té, infusiones y tisanas</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="negocios-block bg-crema2">
+        <h3>Para negocios</h3>
+        <p>Proveeduría constante y calificada a nivel nacional para cafeterías, hoteles y negocios de food service — el mismo estándar en cada entrega, sin importar el volumen.</p>
+        <p style="margin-top:16px;">¿Compras para tu casa? También te atendemos: pide tu funda de café o té directo por WhatsApp, sin mínimos de negocio.</p>
+      </div>
+
+      <h3 style="margin-top:64px;">Productos destacados</h3>
+      <!-- PENDIENTE 3-5 productos estrella: nombre, origen, notas de sabor, presentación (250g/500g) y precio -->
+      <p style="max-width:640px;">Estamos terminando de montar el catálogo digital con fotos, presentaciones y precios de cada producto. Mientras tanto, ya estamos operando con normalidad: escríbenos por WhatsApp y te confirmamos al momento los orígenes disponibles, presentaciones (250 g / 500 g) y precio.</p>
+      <div class="productos-grid">
+        <div class="producto-card">
+          <div class="placeholder-box"></div>
+          <span class="chip">Catálogo próximamente</span>
+        </div>
+        <div class="producto-card">
+          <div class="placeholder-box"></div>
+          <span class="chip">Catálogo próximamente</span>
+        </div>
+        <div class="producto-card">
+          <div class="placeholder-box"></div>
+          <span class="chip">Catálogo próximamente</span>
+        </div>
+      </div>
+
+      <p style="margin-top:32px;"><a class="btn btn-secondary" href="https://wa.me/593984231110" target="_blank" rel="noopener">Cotiza tu pedido</a></p>
+    </div>
+  </section>
+
+  <!-- ===== 4. HERRAMIENTAS Y MÁQUINAS ===== -->
+  <section id="herramientas" class="bg-crema2">
+    <div class="container">
+      <span class="eyebrow">Equipo</span>
+      <h2>Herramientas y máquinas</h2>
+      <p>Importamos periódicamente equipo para preparar café y té en casa o en tu negocio: molinos manuales, prensas V60, Chemex y Aeropress, balanzas y termómetros de precisión, y equipo especializado para té. Trabajamos con Seitea como aliado para té de especialidad.</p>
+
+      <div class="herramientas-grid">
+        <div class="herr-card">
+          <div class="icon">☕</div>
+          <h3>Molinos manuales</h3>
+          <p>Para quienes preparan en casa con el mismo criterio que un barista profesional.</p>
+        </div>
+        <div class="herr-card">
+          <div class="icon">🫖</div>
+          <h3>V60 / Chemex / Aeropress</h3>
+          <p>Métodos de filtrado para explorar perfiles de sabor con precisión.</p>
+        </div>
+        <div class="herr-card">
+          <div class="icon">⚖️</div>
+          <h3>Balanzas y termómetros</h3>
+          <p>Precisión para una receta consistente, no una taza al azar.</p>
+        </div>
+        <div class="herr-card">
+          <div class="icon">🌿</div>
+          <h3>Equipo de té</h3>
+          <p>Herramientas especializadas para infusión de té de especialidad.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        No solo vendemos el equipo — lo instalamos y damos soporte técnico después de la compra. Comprar una máquina en Ratio no es comprarla en cualquier tienda genérica.
+      </div>
+
+      <div class="aliado-block">
+        <div>
+          <h3>A quién le vende</h3>
+          <p>Cafeterías y negocios de food service, retail, y negocios que están armando su propia marca de café.</p>
+        </div>
+        <div>
+          <h3>Aliado</h3>
+          <p>Trabajamos junto a <strong>Seitea</strong>, aliado de té de especialidad, para ampliar nuestra oferta de equipo e insumos de té.</p>
+        </div>
+      </div>
+
+      <p style="margin-top:32px;">
+        <span class="chip" style="margin-bottom:16px; display:inline-block;">Cotiza aquí — sin precios públicos aún</span><br>
+        <a class="btn btn-primary" href="https://wa.me/593984231110" target="_blank" rel="noopener">Cotiza tu equipo por WhatsApp</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 5. CAPACITACIONES Y WORKSHOPS ===== -->
+  <section id="capacitaciones">
+    <div class="container">
+      <span class="eyebrow">Formación</span>
+      <h2>Capacitaciones y workshops</h2>
+      <p>Talleres de brew y espresso, catas de café y de té, y sesiones de té de especialidad — presenciales o virtuales, adaptados a cada cliente. Dirigidos tanto a quien recién se enamora del café o el té en casa, como a baristas, equipos de trabajo y negocios que quieren aprender a operar su propia marca.</p>
+
+      <div class="capacita-grid">
+        <div class="precio-card">
+          <div class="precio">$25 – $100</div>
+          <div class="sub">por persona, según formato y contenido. La duración depende del cliente y la época del año; los talleres se personalizan.</div>
+          <ul>
+            <li>✅ Personalizado</li>
+            <li>✅ Presencial o virtual</li>
+            <li>✅ Certificado de asistencia y aprendizaje</li>
+          </ul>
+          <a class="btn btn-primary" style="margin-top:16px;" href="https://wa.me/593984231110" target="_blank" rel="noopener">Reserva tu cupo por WhatsApp</a>
+        </div>
+        <div class="badge-card">
+          <span class="chip chip-magenta">Próximamente</span>
+          <h3 style="margin-top:16px;">Power rings tipo matcha</h3>
+          <p>Estamos preparando un nuevo formato de taller. Muy pronto compartimos los detalles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. TESTIMONIOS ===== -->
+  <!-- PENDIENTE: reemplazar por 3-4 testimonios reales + logos de aliados (se resuelve en onboarding con Fabricio). -->
+  <section id="testimonios" class="bg-crema2">
+    <div class="container">
+      <span class="eyebrow">Prueba social</span>
+      <h2>Lo que dicen quienes ya trabajan con Ratio</h2>
+      <div class="testi-reservado">
+        <div class="avatar-placeholder" style="margin:0;"></div>
+        <div>
+          <p style="margin:0 0 8px;">Estamos recopilando las experiencias de clientes y negocios que ya trabajan con nosotros.</p>
+          <span class="chip">Próximamente</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7. GALERÍA ===== -->
+  <section id="galeria">
+    <div class="container">
+      <span class="eyebrow">Producto, equipo y capacitaciones en acción</span>
+      <h2>Galería</h2>
+      <!-- PENDIENTE: curar 8-12 fotos finales desde Instagram/Drive -->
+      <div class="galeria-carousel">
+        <button type="button" class="carousel-arrow prev" id="galeriaPrev" aria-label="Foto anterior">‹</button>
+        <button type="button" class="carousel-arrow next" id="galeriaNext" aria-label="Foto siguiente">›</button>
+        <div class="galeria-track" id="galeriaTrack">
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Cafe/Captura de pantalla 2026-08-17 095942.png" data-lightbox-alt="Preparación de café en barra Ratio">
+              <img src="./Cafe/Captura de pantalla 2026-08-17 095942.png" alt="Preparación de café en barra Ratio" width="430" height="578" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Té/Captura de pantalla 2026-08-17 095722.png" data-lightbox-alt="Infusión de té de especialidad">
+              <img src="./Té/Captura de pantalla 2026-08-17 095722.png" alt="Infusión de té de especialidad" width="461" height="557" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Cafe/Captura de pantalla 2026-08-17 100020.png" data-lightbox-alt="Grano de café tostado">
+              <img src="./Cafe/Captura de pantalla 2026-08-17 100020.png" alt="Grano de café tostado" width="425" height="559" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Té/Captura de pantalla 2026-08-17 100537.png" data-lightbox-alt="Set de té e infusiones">
+              <img src="./Té/Captura de pantalla 2026-08-17 100537.png" alt="Set de té e infusiones" width="432" height="551" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Cafe/Captura de pantalla 2026-08-17 100102.png" data-lightbox-alt="Equipo de filtrado de café">
+              <img src="./Cafe/Captura de pantalla 2026-08-17 100102.png" alt="Equipo de filtrado de café" width="461" height="575" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Té/Captura de pantalla 2026-08-17 101625.png" data-lightbox-alt="Taller de preparación de té">
+              <img src="./Té/Captura de pantalla 2026-08-17 101625.png" alt="Taller de preparación de té" width="428" height="544" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Cafe/Captura de pantalla 2026-08-17 100645.png" data-lightbox-alt="Cata de café de especialidad">
+              <img src="./Cafe/Captura de pantalla 2026-08-17 100645.png" alt="Cata de café de especialidad" width="580" height="383" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Té/Captura de pantalla 2026-08-17 101706.png" data-lightbox-alt="Detalle de infusión de té">
+              <img src="./Té/Captura de pantalla 2026-08-17 101706.png" alt="Detalle de infusión de té" width="411" height="561" loading="lazy">
+            </button>
+          </div>
+          <div class="galeria-slide">
+            <button type="button" class="galeria-item" data-lightbox-src="./Cafe/Captura de pantalla 2026-08-17 100842.png" data-lightbox-alt="Café de especialidad Ratio">
+              <img src="./Cafe/Captura de pantalla 2026-08-17 100842.png" alt="Café de especialidad Ratio" width="518" height="558" loading="lazy">
+            </button>
+          </div>
+        </div>
+        <div class="carousel-dots" id="galeriaDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. FAQ ===== -->
+  <section id="faq">
+    <div class="container">
+      <span class="eyebrow">Resolviendo la duda antes de que frene la venta</span>
+      <h2>Preguntas frecuentes</h2>
+      <!-- PENDIENTE: validar con Fabricio + 2-3 más -->
+      <div class="faq-list">
+        <details name="faq-group">
+          <summary>¿Por qué el café/té de especialidad cuesta más que uno comercial?</summary>
+          <p>Porque cada lote se selecciona, se tuesta y se prepara para resaltar su origen — no para rendir volumen. La diferencia se nota en la taza, no solo en el empaque.</p>
+        </details>
+        <details name="faq-group">
+          <summary>¿Cómo sé que voy a recibir siempre el mismo nivel de calidad?</summary>
+          <p>Trabajamos con proveeduría calificada y constante: el estándar no cambia entre un pedido y el siguiente, sea para tu casa o para tu negocio.</p>
+        </details>
+        <details name="faq-group">
+          <summary>¿Ofrecen soporte si compro una máquina y falla?</summary>
+          <p>Sí — instalación y soporte técnico post-venta incluidos.</p>
+        </details>
+        <details name="faq-group">
+          <summary>¿Los talleres son solo para quien ya sabe de café/té?</summary>
+          <p>No. Se personalizan según el nivel de cada persona o equipo, desde principiante hasta barista profesional.</p>
+        </details>
+        <details name="faq-group">
+          <summary>¿Venden al detalle o solo trabajan con negocios?</summary>
+          <p>Vendemos las dos cosas: si quieres una sola funda de café o té para tu casa, la pides directo por WhatsApp sin mínimos; y si eres cafetería, hotel u otro negocio, armamos proveeduría constante por volumen.</p>
+        </details>
+        <details name="faq-group">
+          <summary>¿Hacen envíos a otras ciudades?</summary>
+          <p>Por ahora la venta es con retiro en Ambato. Escríbenos por WhatsApp y te confirmamos si hay alguna opción de envío disponible para tu ciudad.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+<!-- ===== 9. CONTACTO + FOOTER (unificados, versión compacta) ===== -->
+<footer id="contacto" class="site-footer">
+  <div class="container">
+    <div class="footer-info">
+      <a class="footer-info-item" href="https://wa.me/593984231110" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C6.48 2 2 6.35 2 11.7c0 1.86.55 3.6 1.5 5.08L2 22l5.4-1.44a10.2 10.2 0 0 0 4.6 1.1c5.52 0 10-4.35 10-9.7C22 6.35 17.52 2 12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.3 10.6c.5 2.6 2.5 4.5 5.1 4.9.9.15 1.6-.5 1.4-1.3l-.2-.7a.8.8 0 0 0-.6-.55l-1.3-.3a.8.8 0 0 0-.75.2l-.35.35a5 5 0 0 1-2.2-2.15l.35-.35a.8.8 0 0 0 .2-.75l-.3-1.3a.8.8 0 0 0-.55-.6l-.7-.2c-.8-.2-1.45.5-1.3 1.4.05.3.1.6.15.85Z" fill="currentColor"/></svg>
+        0984 232 110
+      </a>
+      <span class="footer-dot" aria-hidden="true">·</span>
+      <a class="footer-info-item" href="https://instagram.com/ratio.coffe" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+        @ratio.coffe
+      </a>
+      <span class="footer-dot" aria-hidden="true">·</span>
+      <span class="footer-info-item">Lun–Sáb · 8 a.m.–9 p.m.</span>
+      <span class="footer-dot" aria-hidden="true">·</span>
+      <span class="footer-info-item">Retiro en Ambato, Ecuador</span>
+      <span class="footer-dot" aria-hidden="true">·</span>
+      <span class="footer-info-item">Envíos y pagos: se coordinan por WhatsApp</span>
+    </div>
+
+    <div class="contacto-final">
+      <a class="btn btn-primary" href="https://wa.me/593984231110" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    </div>
+
+    <div class="footer-brand">
+      <img src="./Recursos/Captura de pantalla 2026-08-17 092917.png" alt="Logo de Ratio Café & Té">
+      <p>© 2026 Ratio Café & Té · Diseño y desarrollo: Kairos</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="https://wa.me/593984231110" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <span class="wa-icon" aria-hidden="true">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.36.674 4.56 1.84 6.42L4 29l7.77-1.79A11.94 11.94 0 0 0 16 27c6.628 0 12-5.373 12-12S22.629 3 16.001 3Z" fill="#fff"/>
+      <path d="M23.16 18.5c-.34-.17-2-.99-2.31-1.1-.31-.11-.54-.17-.76.17-.22.34-.87 1.1-1.07 1.32-.2.22-.39.25-.73.08-.34-.17-1.43-.53-2.72-1.68-1.01-.9-1.68-2.01-1.88-2.35-.2-.34-.02-.52.15-.69.15-.15.34-.39.51-.59.17-.2.22-.34.34-.56.11-.22.06-.42-.03-.59-.08-.17-.76-1.83-1.04-2.51-.27-.65-.55-.56-.76-.57-.2-.01-.42-.01-.65-.01-.22 0-.59.08-.9.42-.31.34-1.18 1.15-1.18 2.81 0 1.66 1.21 3.26 1.38 3.49.17.22 2.38 3.63 5.76 5.09.8.35 1.43.55 1.92.71.81.26 1.54.22 2.12.13.65-.1 2-.82 2.28-1.6.28-.79.28-1.47.2-1.6-.08-.14-.31-.22-.65-.39Z" fill="#25D366"/>
+    </svg>
+  </span>
+  <span class="wa-label">Escríbenos por WhatsApp</span>
+</a>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Cerrar foto ampliada">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script>
+  (function () {
+    // Header scroll-state
+    var header = document.getElementById('site-header');
+    function onScroll() {
+      if (window.scrollY > 12) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Mobile menu toggle
+    var toggle = document.getElementById('navToggle');
+    var menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', function () {
+      var isOpen = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // FAQ accordion — solo uno abierto a la vez
+    var faqItems = document.querySelectorAll('#faq details');
+    faqItems.forEach(function (item) {
+      item.addEventListener('toggle', function () {
+        item.setAttribute('aria-expanded', item.open ? 'true' : 'false');
+        if (item.open) {
+          faqItems.forEach(function (other) {
+            if (other !== item) other.open = false;
+          });
+        }
+      });
+    });
+
+    // Galería — lightbox para ampliar foto
+    var lightbox = document.getElementById('lightbox');
+    var lightboxImg = document.getElementById('lightboxImg');
+    var lightboxClose = document.getElementById('lightboxClose');
+    var lastFocused = null;
+
+    function openLightbox(src, alt) {
+      lastFocused = document.activeElement;
+      lightboxImg.src = src;
+      lightboxImg.alt = alt || '';
+      lightbox.classList.add('open');
+      lightboxClose.focus();
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+      if (lastFocused) lastFocused.focus();
+    }
+    document.querySelectorAll('.galeria-item').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openLightbox(btn.getAttribute('data-lightbox-src'), btn.getAttribute('data-lightbox-alt'));
+      });
+    });
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+
+    // Galería — carrusel: flechas, dots y sincronización con el scroll
+    var galeriaTrack = document.getElementById('galeriaTrack');
+    if (galeriaTrack) {
+      var galeriaSlides = Array.prototype.slice.call(galeriaTrack.querySelectorAll('.galeria-slide'));
+      var galeriaDots = document.getElementById('galeriaDots');
+      var galeriaPrev = document.getElementById('galeriaPrev');
+      var galeriaNext = document.getElementById('galeriaNext');
+
+      galeriaSlides.forEach(function (slide, i) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'carousel-dot';
+        dot.setAttribute('aria-label', 'Ir a foto ' + (i + 1) + ' de ' + galeriaSlides.length);
+        dot.addEventListener('click', function () {
+          slide.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        });
+        galeriaDots.appendChild(dot);
+      });
+      var dotEls = Array.prototype.slice.call(galeriaDots.querySelectorAll('.carousel-dot'));
+
+      function scrollStep(dir) {
+        var slideWidth = galeriaSlides[0].getBoundingClientRect().width + 20;
+        galeriaTrack.scrollBy({ left: dir * slideWidth, behavior: 'smooth' });
+      }
+      galeriaPrev.addEventListener('click', function () { scrollStep(-1); });
+      galeriaNext.addEventListener('click', function () { scrollStep(1); });
+
+      var scrollTimer = null;
+      function updateActiveDot() {
+        var trackRect = galeriaTrack.getBoundingClientRect();
+        var center = trackRect.left + trackRect.width / 2;
+        var closest = 0;
+        var closestDist = Infinity;
+        galeriaSlides.forEach(function (slide, i) {
+          var r = slide.getBoundingClientRect();
+          var dist = Math.abs((r.left + r.width / 2) - center);
+          if (dist < closestDist) { closestDist = dist; closest = i; }
+        });
+        dotEls.forEach(function (d, i) { d.classList.toggle('active', i === closest); });
+      }
+      galeriaTrack.addEventListener('scroll', function () {
+        if (scrollTimer) clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(updateActiveDot, 100);
+      }, { passive: true });
+      updateActiveDot();
+    }
+
+    // WhatsApp float — aparece tras 600ms, se oculta sobre el footer
+    var waFloat = document.getElementById('waFloat');
+    setTimeout(function () { waFloat.classList.add('visible'); }, 600);
+
+    var footer = document.querySelector('.site-footer');
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          waFloat.style.opacity = entry.isIntersecting ? '0' : '';
+          waFloat.style.pointerEvents = entry.isIntersecting ? 'none' : 'auto';
+        });
+      }, { threshold: 0.1 });
+      observer.observe(footer);
+    }
+  })();
+</script>
+</body>
+</html>
